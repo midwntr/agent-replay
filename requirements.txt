@@ -1,0 +1,10 @@
+# The core library, CLI, proxy, web view and tests use only the Python 3.12+
+# standard library. These are optional extras.
+#
+# Optional test runner; the suite is plain unittest and also runs with:
+#   python3 -m unittest discover -s tests -v
+pytest>=8.0
+#
+# Optional real-model transport. The built-in OpenAI-compatible adapter uses
+# urllib, so httpx is only needed if you swap in a different transport.
+httpx>=0.27
